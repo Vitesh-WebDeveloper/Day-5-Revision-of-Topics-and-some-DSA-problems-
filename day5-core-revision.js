@@ -219,8 +219,3 @@ for (let i = 0; i < word.length; i++) {
   }
 }
 console.log(count); // 3
-
-{
-
-  
-}
